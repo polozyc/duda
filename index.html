@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Come mais, Rapunzel! 🍝💖</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: display fofo + body limpo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       TELA INICIAL
+  ══════════════════════════════════════════ -->
+  <div id="screen-start" class="screen active">
+    <div class="start-card">
+      <div class="crown">👑</div>
+      <h1 class="title">Come mais,<br/><span class="highlight">Rapunzel!</span></h1>
+      <p class="subtitle">Clique nas comidas antes que caiam!<br/>
+        Chegue a <strong>10 pontos</strong> e ganhe um presente 💖</p>
+      <div class="food-preview">🍕 🍔 🍓 🍩 🍜</div>
+      <button id="btn-start" class="btn-primary">Jogar agora ✨</button>
+    </div>
+    <!-- Partículas decorativas de fundo -->
+    <div class="bg-sparkles" id="bg-sparkles"></div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       TELA DE JOGO
+  ══════════════════════════════════════════ -->
+  <div id="screen-game" class="screen">
+
+    <!-- HUD topo -->
+    <div id="hud">
+      <div class="hud-item">
+        <span class="hud-label">Pontos</span>
+        <span id="score-display" class="hud-value">0</span>
+      </div>
+      <div class="hud-progress">
+        <div id="progress-bar"><div id="progress-fill"></div></div>
+        <span id="progress-text">0 / 10</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Nível</span>
+        <span id="level-display" class="hud-value">1</span>
+      </div>
+    </div>
+
+    <!-- Área de jogo onde as comidas caem -->
+    <div id="game-area"></div>
+
+    <!-- Frase motivacional -->
+    <div id="phrase-box" class="phrase-box hidden"></div>
+
+    <!-- Personagem Rapunzel (decorativo) -->
+    <div id="rapunzel-char">
+      <div class="rapunzel-face">👧</div>
+      <div class="rapunzel-hair">🟡</div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       TELA FINAL (WIN)
+  ══════════════════════════════════════════ -->
+  <div id="screen-win" class="screen">
+    <div class="win-content">
+      <div id="confetti-area"></div>
+      <div class="win-emoji">🍝</div>
+      <h2 class="win-title">Vai comer agora<br/><span class="win-name">Rapunzel</span> 🍝💖</h2>
+      <p class="win-sub">Você passou no teste! Agora vai comer de verdade 😄</p>
+      <div class="hearts-row">💖 💖 💖</div>
+      <button id="btn-replay" class="btn-primary">Jogar de novo 🎮</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
